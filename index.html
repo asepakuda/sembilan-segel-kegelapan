@@ -12,13 +12,13 @@
 var HARGA = {
 
   // PAKAIAN
-  "Jubah Fajar Retak": 5600,
-  "Jubah Angin Malam": 8000,
-  "Selendang Bara": 11000,
-  "Zirah Tanduk Emas": 16000,
-  "Zirah Sisik Samudra": 19000,
-  "Teratai Perak": 56000,
-  "Sayap Biru Emas": 900000,
+  "Jubah Fajar Retak": 10600,
+  "Jubah Angin Malam": 16000,
+  "Selendang Bara": 19000,
+  "Zirah Tanduk Emas": 27000,
+  "Zirah Sisik Samudra": 48000,
+  "Teratai Perak": 96000,
+  "Sayap Biru Emas": 100000,
 
   // RAMUAN DAN DUPA
   "Ramuan Nyawa": 60,
@@ -67,6 +67,49 @@ var HARGA = {
   "Api Putih": 1400,
 
 };
+</script>
+<script>
+/* ==================================================
+   POIN YANG DIDAPAT. ANGKANYA BOLEH KAMU UBAH.
+   100 = biasa, 200 = dua kali lipat, 300 = tiga kali lipat.
+   Jangan hapus tanda kutip, titik dua, dan koma.
+   ================================================== */
+var POIN = {
+
+  "Tugas misi": 210,
+  "Permintaan warga": 130,
+  "Monster": 150,
+  "Raja": 300,
+  "Peti tua": 110,
+
+};
+</script>
+<script>
+// Memasukkan angka di atas ke dalam game. Bagian ini tidak perlu diubah.
+function terapkanPoin() {
+  if (typeof TOKO === 'undefined' || typeof BANTU === 'undefined' || TOKO.poinDiatur) return;
+  TOKO.poinDiatur = true;
+  var kini = 1, dapat = TOKO.dapat, hadiah = BANTU.hadiah;
+  function kali(nama) {
+    var v = window.POIN && window.POIN[nama];
+    if (typeof v === 'string') v = v.trim() ? +v.replace(/[%\s]/g, '').replace(',', '.') : NaN;
+    return typeof v === 'number' && isFinite(v) && v >= 0 ? Math.min(v, 100000) / 100 : 1;
+  }
+  function bungkus(benda, fungsi, nama) {
+    var asli = benda[fungsi];
+    benda[fungsi] = function (a) { var lama = kini; kini = kali(typeof nama === 'function' ? nama(a) : nama); try { return asli.apply(this, arguments); } finally { kini = lama; } };
+  }
+  TOKO.dapat = function (n, senyap) { return dapat.call(this, n * kini, senyap); };
+  BANTU.hadiah = function (j) { return hadiah.call(this, j) * kali('Permintaan warga'); };
+  // game.js yang sedikit lebih lama belum membaca daftar HARGA sendiri
+  if (typeof hargaU === 'undefined' && window.HARGA) {
+    BUSANA.forEach(function (b) { if (HARGA[b.nama] >= 0) b.harga = Math.round(HARGA[b.nama]); });
+    BARANG.forEach(function (b) { if (b.h !== undefined && HARGA[b.nama] >= 0) b.h = Math.round(HARGA[b.nama]); });
+  }
+  bungkus(MISI, 'naik', 'Tugas misi');
+  bungkus(PETI, 'isi', 'Peti tua');
+  bungkus(TOKO, 'poinM', function (m) { return m.kelas === 2 ? 'Raja' : 'Monster'; });
+}
 </script>
 <meta name="claude:search" content="Sembilan Segel Kegelapan adalah game RPG aksi 3D untuk HP. Pemain mengendalikan Agares, pendekar muda berjubah hitam merah yang memegang pedang iblis Angkara, menjelajahi lembah dengan danau, air terjun, hutan, siang dan malam. Pertarungan memakai tombol sentuh: serangan berantai, melesat, jurus, dan Auto, melawan puluhan monster dan 26 raja, sampai sembilan segel pedang pecah.">
 <meta name="description" content="RPG aksi 3D. Agares memulai petualangan dari level 1 dengan pedang iblis Angkara yang masih tersegel sembilan lapis.">
@@ -179,7 +222,7 @@ if ('serviceWorker' in navigator && /^https?:/.test(location.protocol)) navigato
   }
   function muat() {
     var s = document.createElement('script'); s.src = 'game.js?v=01689b4e71'; s.onerror = gagal;
-    s.onload = function () { if (mulai.disabled && mulai.textContent === 'Mengunduh game') mulai.textContent = siap; };
+    s.onload = function () { try { terapkanPoin(); } catch (e) { console.warn(e); } if (mulai.disabled && mulai.textContent === 'Mengunduh game') mulai.textContent = siap; };
     document.body.appendChild(s);
   }
   if (document.readyState === 'complete') muat(); else addEventListener('load', muat);
