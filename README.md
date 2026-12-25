@@ -2,16 +2,16 @@
 
 RPG aksi 3D untuk HP. Agares memulai petualangan dari level 1. Dia lemah, sendirian, dan memegang Angkara, pedang iblis berskala absolut yang masih dikurung sembilan segel. Segelnya pecah satu per satu saat dia mengalahkan musuh yang levelnya lebih tinggi, dan takdir tidak pernah mengizinkannya mati.
 
-Seluruh game ada di `index.html`. File lainnya dipakai supaya game bisa dipasang sebagai aplikasi.
+`index.html` adalah halaman pembukanya dan `game.js` adalah isi gamenya. Dua file itu wajib ada. File lainnya dipakai supaya game bisa dipasang sebagai aplikasi.
 
 Alamat game: `https://asepakuda.github.io/sembilan-segel-kegelapan/`
 
 ## Memasang di GitHub lewat HP
 
-1. Ekstrak `Game-untuk-GitHub.zip` di File Manager. Hasilnya satu folder berisi 11 file.
+1. Ekstrak `Game-untuk-GitHub.zip` di File Manager. Hasilnya satu folder berisi 12 file.
 2. Di github.com tekan **+ > New repository**, isi namanya `sembilan-segel-kegelapan`, pilih **Public**, lalu tekan **Create repository**.
-3. Tekan **uploading an existing file**, buka folder hasil ekstrak, pilih 11 file ini sekaligus, lalu tekan **Commit changes**:
-   `index.html`, `manifest.json`, `sw.js`, `ikon-192.png`, `ikon-512.png`, `ikon-maskable-192.png`, `ikon-maskable-512.png`, `layar-1.jpg`, `layar-2.jpg`, `layar-3.jpg`, `README.md`
+3. Tekan **uploading an existing file**, buka folder hasil ekstrak, pilih 12 file ini sekaligus, lalu tekan **Commit changes**:
+   `index.html`, `game.js`, `manifest.json`, `sw.js`, `ikon-192.png`, `ikon-512.png`, `ikon-maskable-192.png`, `ikon-maskable-512.png`, `layar-1.jpg`, `layar-2.jpg`, `layar-3.jpg`, `README.md`
 4. Buka **Settings > Pages**, pilih **Deploy from a branch**, branch **main**, folder **/ (root)**, lalu tekan **Save**.
 5. Tunggu 2 sampai 5 menit, lalu buka alamat game di atas.
 
@@ -23,7 +23,8 @@ Nama file jangan diubah, dan semuanya harus sejajar, tidak di dalam folder. File
 | --- | --- |
 | Tulisan 404 | Ulangi langkah 4, lalu tunggu beberapa menit |
 | Tulisan dari README ini | `index.html` belum terunggah, atau berada di dalam folder |
-| Game muncul, tapi `https://asepakuda.github.io/sembilan-segel-kegelapan/manifest.json` menampilkan 404 | Unggah lagi 11 file di langkah 3 |
+| Game muncul, tapi `https://asepakuda.github.io/sembilan-segel-kegelapan/manifest.json` menampilkan 404 | Unggah lagi 12 file di langkah 3 |
+| Tulisan "File game.js tidak ditemukan" | Unggah `game.js`, sejajar dengan `index.html` |
 
 ## Membuat APK di pwabuilder.com
 
