@@ -58,12 +58,51 @@ Bar alamat hilang setelah Android bisa memastikan bahwa APK dan alamat game dimi
 | Panah ganda | Melesat untuk menghindar. Tepat waktu berarti serangan balasan menguat |
 | Lima tombol jurus | Terbuka satu per satu saat segel pecah |
 | Lingkaran bidik | Mengganti sasaran |
-| Botol | Meminum ramuan |
+| Botol | Ketuk untuk meminum ramuan nyawa. Tahan untuk membuka tas |
 | Auto | Agares bertarung sendiri |
+| Tulisan misi di kiri layar | Ketuk supaya Agares berjalan sendiri ke tujuan. Ketuk lagi untuk berhenti |
+| Bicara dengan ... | Muncul saat Agares berdiri di dekat warga desa |
+| Lawan ... | Muncul di gelanggang raja setelah semua tugas bab itu selesai |
+
+### Misi dan raja
+
+Cerita terbagi menjadi 26 bab, satu bab untuk satu raja. Setiap bab berisi empat tugas: menemui warga, berburu, mencari benda, menjaga desa, atau mengalahkan panglima. Raja baru bisa dilawan setelah keempat tugas bab itu selesai. Raja yang sudah pernah dikalahkan tetap bisa dilawan lagi kapan saja.
+
+Tanda seru emas di layar dan di peta menunjukkan tujuan misi. Daftar lengkapnya ada di tombol tiga garis, lalu **Misi**.
+
+### Delapan desa
+
+Sekar Wening, Padi Kencana, Tapak Besi, Arung Biru, Telaga Mina, Jati Rimba, Batu Penjaga, dan Kabut Tinggi. Setiap desa punya warga sendiri yang bisa diajak bicara. Monster tidak masuk ke desa, kecuali saat misi menjaga desa. Buka **Peta** lalu ketuk nama desa untuk langsung ke sana.
+
+### Poin dan toko
+
+Poin didapat dari monster yang kalah, raja, tugas misi, peti tua, dan permintaan warga. Warga yang butuh bantuan punya tanda tanya hijau di atas kepalanya, dua orang di setiap desa. Toko dibuka dari tombol tiga garis, atau dengan berbicara kepada pedagang di desa.
+
+| Bagian toko | Isinya |
+| --- | --- |
+| Pakaian | Tujuh pakaian Agares, 2.500 sampai 40.000 poin. Bisa dicoba dulu sebelum dibeli |
+| Ramuan | Sebelas ramuan dan dupa, misalnya ramuan stamina dan ramuan tenaga |
+| Pedang | Penguat Angkara: serangan, kritis, kecepatan, penyerap nyawa, dan jiwa |
+| Latihan | Nyawa, stamina, ketahanan, kecepatan jurus, dan isi botol |
+| Pusaka | Delapan benda yang selalu bekerja setelah dibeli |
+| Api pedang | Lima warna api untuk Angkara dan jurusnya |
+
+Ramuan yang dibeli masuk ke **Tas**. Saat bertarung, tahan tombol botol untuk membukanya.
+
+### Mengubah harga toko
+
+1. Buka `index.html` di repository, lalu tekan ikon pensil (**Edit this file**).
+2. Daftar harganya ada di bagian paling atas, di bawah tulisan **HARGA DI TOKO**.
+3. Ganti angkanya saja, tanpa titik: `5000`, bukan `5.000`. Tanda kutip, titik dua, dan koma jangan dihapus.
+4. Tekan **Commit changes**, tunggu 2 sampai 5 menit, lalu tutup dan buka lagi gamenya dengan internet menyala.
+
+Kalau ada tanda yang terhapus, game tetap jalan dengan harga bawaan.
+
+### Peti dan simpanan
 
 Empat belas peti tua tersembunyi di lembah. Kotak emas di peta menunjukkan letaknya, dan peti terbuka sendiri saat Agares mendekat. Isinya ramuan, jiwa kuno, dan kekuatan yang menetap.
 
-Tombol tiga garis berisi daftar 26 raja, pedang Angkara, peta, cara bermain, dan pengaturan. Kesulitan, kualitas gambar, cuaca, waktu, suara, serta letak tombol bisa diatur di sana. Kemajuan tersimpan otomatis di HP.
+Tombol tiga garis berisi misi, toko, tas, daftar 26 raja, pedang Angkara, peta, cara bermain, dan pengaturan. Kesulitan, kualitas gambar, cuaca, waktu, suara, serta letak tombol bisa diatur di sana. Kemajuan tersimpan otomatis di HP.
 
 Di komputer: WASD berjalan, tetikus memutar kamera, J menyerang, K melesat, spasi melompat, 1 sampai 5 jurus.
 

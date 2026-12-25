@@ -1,6 +1,6 @@
 // Membuat game bisa dipasang sebagai aplikasi dan tetap terbuka tanpa internet.
 // Versi terbaru selalu dicoba lebih dulu. Kalau internet lambat atau mati, salinan di HP yang dipakai.
-const VERSI = 'ec5bde1234', LACI = 'sembilan-segel-' + VERSI;
+const VERSI = '01689b4e71', LACI = 'sembilan-segel-' + VERSI;
 const WAJIB = ['./', './index.html', './game.js?v=' + VERSI], PELENGKAP = ['./manifest.json', './ikon-192.png', './ikon-512.png'];
 const SABAR = 4000; // milidetik menunggu internet sebelum memakai salinan
 const ambil = (laci, b) => laci.add(new Request(b, { cache: 'no-cache' }));
