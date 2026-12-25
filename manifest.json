@@ -1,0 +1,28 @@
+{
+  "id": "./",
+  "name": "Sembilan Segel Kegelapan",
+  "short_name": "Sembilan Segel",
+  "description": "RPG aksi 3D. Agares memulai petualangan dari level 1 dengan pedang iblis Angkara yang masih tersegel sembilan lapis.",
+  "lang": "id",
+  "dir": "ltr",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "display_override": ["fullscreen", "standalone"],
+  "orientation": "any",
+  "background_color": "#0d0b10",
+  "theme_color": "#0d0b10",
+  "categories": ["games", "entertainment"],
+  "prefer_related_applications": false,
+  "icons": [
+    { "src": "ikon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "ikon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "ikon-maskable-192.png", "sizes": "192x192", "type": "image/png", "purpose": "maskable" },
+    { "src": "ikon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ],
+  "screenshots": [
+    { "src": "layar-1.jpg", "sizes": "720x1280", "type": "image/jpeg", "form_factor": "narrow", "label": "Agares menjelajahi lembah" },
+    { "src": "layar-2.jpg", "sizes": "720x1280", "type": "image/jpeg", "form_factor": "narrow", "label": "Pertarungan melawan monster" },
+    { "src": "layar-3.jpg", "sizes": "1280x720", "type": "image/jpeg", "form_factor": "wide", "label": "Melawan raja raksasa" }
+  ]
+}
